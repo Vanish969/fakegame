@@ -1,0 +1,10 @@
+{
+  "name": "Fake Game",
+  "description": "Shows a game status with a platform label and custom images",
+  "authors": [{ "name": "Cloud" }, { "name": "Vanish" }],
+  "main": "index.js",
+  "hash": "v2",
+  "vendetta": {
+    "icon": "ionicons/game-controller"
+  }
+}
